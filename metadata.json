@@ -1,0 +1,6 @@
+{
+  "name": "CV to Google Docs Generator",
+  "description": "Create a professional CV from your details and profile picture, formatted and saved directly into a Google Doc.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
